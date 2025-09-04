@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pearl Light Productions</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="Images/background/logo.png" alt="Pearl Light Productions Logo" class="nav-logo-img">
+                <h2>Pearl Light Productions</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link hidden">About</a>
+                <a href="shows.html" class="nav-link hidden">Shows</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing Section -->
+    <section id="home" class="landing">
+        <video autoplay muted loop class="landing-video">
+            <source src="Video/Pearl Light Deck Landing.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="landing-overlay">
+            <div class="landing-content">
+                <h1>Pearl Light Productions</h1>
+                <p>Building the future of storytelling from Abu Dhabi</p>
+                <div class="cta-buttons">
+                    <button class="cta-btn primary" id="investor-portal-btn">Investor Portal</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investor Portal Modal -->
+    <div class="modal-overlay" id="investor-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Investor Portal</h2>
+                <button class="close-btn" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Welcome to Pearl Light Productions. Please provide your information to access our portfolio.</p>
+                <div class="registration-form">
+                    <div class="form-group">
+                        <label for="user-name">Full Name</label>
+                        <input type="text" id="user-name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="user-email">Email Address</label>
+                        <input type="email" id="user-email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password-input">Password</label>
+                        <input type="password" id="password-input" placeholder="Enter password" required>
+                    </div>
+                    <button id="login-btn">Access Portfolio</button>
+                    <p id="password-error" class="error-message"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-section hidden">
+        <div class="container">
+            <h2>About Pearl Light Productions</h2>
+            <div class="about-content">
+                <p>Pearl Light Productions is looking to establish itself as an inspiring new voice in the entertainment industry. Based in the Yas Creative Hub in Abu Dhabi, we are building an exciting new creative, production and distribution model for the future. We believe the traditional systems are struggling to adapt, weighed down by inefficiency and outdated structures. Our approach is to establish a space where creativity thrives, where distribution is re-imagined, and where engagement is driven by quality, not algorithms.</p>
+                
+                <p>At Pearl Light, we're building more than a production strategy, we're building a blueprint for the future of storytelling. Now, we're inviting investors to join us for an experience like no other and together in Abu Dhabi, we can build that vision from the ground up.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shows Section -->
+    <section id="shows" class="shows-section hidden">
+        <div class="container">
+            <h2>Our Shows</h2>
+            <div class="shows-tabs">
+                <button class="tab-btn active" data-show="kowloon">KOWLOON</button>
+                <button class="tab-btn" data-show="all-time-high">ALL TIME HIGH</button>
+                <button class="tab-btn" data-show="claret">CLARET</button>
+                <button class="tab-btn" data-show="elixir">THE ELIXIR</button>
+                <button class="tab-btn" data-show="rusty-nickels">RUSTY NICKELS</button>
+            </div>
+
+            <!-- Kowloon -->
+            <div class="show-content active" id="kowloon">
+                <div class="show-header">
+                    <h3>KOWLOON</h3>
+                    <p class="pitchline">Tokyo Vice meets Blade Runner</p>
+                </div>
+                <div class="show-details">
+                    <div class="show-info">
+                        <p><strong>Logline:</strong> An international incident is declared when a renowned British journalist is murdered inside the Walled City of Kowloon - once the most densely populated square hectare on the planet.</p>
+                        <p><strong>Format:</strong> 6 x 60; Returnable</p>
+                        <p><strong>Package:</strong> Pilot script and full pitch deck.</p>
+                        <p><strong>Journey:</strong> Winner BAFTA Rocliffe 2018. Optioned Red Arrow Studios. Deal negotiated with Fox International.</p>
+                        <p><strong>External Impacts:</strong> Fox International acquired by Disney. Red Arrow Studios internal studio restructured 2020. Covid 2020. Writer's strike 2023.</p>
+                    </div>
+                    <div class="show-media">
+                        <div class="media-tabs">
+                            <button class="media-tab active" data-media="video">Video</button>
+                            <button class="media-tab" data-media="script">Script</button>
+                        </div>
+                        <div class="media-content">
+                            <div class="video-player active" id="kowloon-video">
+                                <div class="placeholder-video">
+                                    <i class="fas fa-play-circle"></i>
+                                    <p>Video content will be embedded here</p>
+                                </div>
+                            </div>
+                            <div class="script-reader" id="kowloon-script">
+                                <div class="placeholder-script">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <p>Script PDF will be embedded here</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- All Time High -->
+            <div class="show-content" id="all-time-high">
+                <div class="show-header">
+                    <h3>ALL TIME HIGH</h3>
+                    <p class="pitchline">The Big Short meets Dopesick</p>
+                </div>
+                <div class="show-details">
+                    <div class="show-info">
+                        <p><strong>Logline:</strong> A mosaic of character stories told during a crypto market surge as the exciting worlds of finance, art, media and crime take another daring leap towards addictive digital currencies.</p>
+                        <p><strong>Format:</strong> 6 x 60; Returnable</p>
+                        <p><strong>Package:</strong> 4 episode scripts fully written and full pitch deck.</p>
+                        <p><strong>Journey:</strong> Optioned by Village Roadshow Entertainment Group and US producer Chris Case 2022. Introduced to Matthew Vaughn (Layer Cake, Kingsman) to direct 2023.</p>
+                        <p><strong>External Impacts:</strong> Writer's strike 2023. Village Roadshow Entertainment Group files for bankruptcy 2025.</p>
+                    </div>
+                    <div class="show-media">
+                        <div class="media-tabs">
+                            <button class="media-tab active" data-media="video">Video</button>
+                            <button class="media-tab" data-media="script">Script</button>
+                        </div>
+                        <div class="media-content">
+                            <div class="video-player active" id="all-time-high-video">
+                                <div class="placeholder-video">
+                                    <i class="fas fa-play-circle"></i>
+                                    <p>Video content will be embedded here</p>
+                                </div>
+                            </div>
+                            <div class="script-reader" id="all-time-high-script">
+                                <div class="placeholder-script">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <p>Script PDF will be embedded here</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Claret -->
+            <div class="show-content" id="claret">
+                <div class="show-header">
+                    <h3>CLARET</h3>
+                    <p class="pitchline">Succession meets Fargo in Napa Valley</p>
+                </div>
+                <div class="show-details">
+                    <div class="show-info">
+                        <p><strong>Logline:</strong> When the owner of a prestigious Napa Valley vineyard dies suddenly on his estate, his daughter battles to save their family business from financial ruin and establish their name during the 1970's American grape rush.</p>
+                        <p><strong>Format:</strong> 8 x 60; Returnable</p>
+                        <p><strong>Package:</strong> Pilot script and full pitch deck.</p>
+                        <p><strong>Journey:</strong> Optioned Red Arrow Studios 2019. Early development with AMC 2020 and multiple rewrites.</p>
+                        <p><strong>External Impacts:</strong> Red Arrow Studios internal studio restructured 2020. Covid 2020. Writer's strike 2023.</p>
+                    </div>
+                    <div class="show-media">
+                        <div class="media-tabs">
+                            <button class="media-tab active" data-media="video">Video</button>
+                            <button class="media-tab" data-media="script">Script</button>
+                        </div>
+                        <div class="media-content">
+                            <div class="video-player active" id="claret-video">
+                                <div class="placeholder-video">
+                                    <i class="fas fa-play-circle"></i>
+                                    <p>Video content will be embedded here</p>
+                                </div>
+                            </div>
+                            <div class="script-reader" id="claret-script">
+                                <div class="placeholder-script">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <p>Script PDF will be embedded here</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Elixir -->
+            <div class="show-content" id="elixir">
+                <div class="show-header">
+                    <h3>THE ELIXIR</h3>
+                    <p class="pitchline">State of Play meets Chernobyl</p>
+                </div>
+                <div class="show-details">
+                    <div class="show-info">
+                        <p><strong>Logline:</strong> The murder of a confidential political source during the London riots of 2011 sparks a thrilling investigation by The Elixir media agency which pushes them to the brink of their personal, professional and ethical limits.</p>
+                        <p><strong>Format:</strong> 6 x 60; Returnable</p>
+                        <p><strong>Package:</strong> Pilot script and full pitch deck.</p>
+                        <p><strong>Journey:</strong> Accepted to the prestigious EAVE Producer's workshop Luxembourg. Shortlisted Studio21 @ Content London. Optioned by Irish production company Doozy. Approached UK entities for partnerships.</p>
+                        <p><strong>External Impacts:</strong> Producer offered senior position in new company and relocates to USA. Writer's strike 2023.</p>
+                    </div>
+                    <div class="show-media">
+                        <div class="media-tabs">
+                            <button class="media-tab active" data-media="video">Video</button>
+                            <button class="media-tab" data-media="script">Script</button>
+                        </div>
+                        <div class="media-content">
+                            <div class="video-player active" id="elixir-video">
+                                <div class="placeholder-video">
+                                    <i class="fas fa-play-circle"></i>
+                                    <p>Video content will be embedded here</p>
+                                </div>
+                            </div>
+                            <div class="script-reader" id="elixir-script">
+                                <div class="placeholder-script">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <p>Script PDF will be embedded here</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rusty Nickels -->
+            <div class="show-content" id="rusty-nickels">
+                <div class="show-header">
+                    <h3>RUSTY NICKELS</h3>
+                    <p class="pitchline">American Gangster meets The Shield</p>
+                </div>
+                <div class="show-details">
+                    <div class="show-info">
+                        <p><strong>Logline:</strong> Based on the remarkable true story of Captain Jack Lawson, a corrupt NYPD narcotics officer who between 1969 and 1974 orchestrated the theft of seventy million dollars worth of French Connection heroin and distributed it through; The Italian Mafia, Frank Lucas (a la American Gangster) and the Irish mob.</p>
+                        <p><strong>Format:</strong> 8 x 60; Returnable</p>
+                        <p><strong>Package:</strong> Pilot script and full pitch deck.</p>
+                        <p><strong>Journey:</strong> Completed in 2025.</p>
+                    </div>
+                    <div class="show-media">
+                        <div class="media-tabs">
+                            <button class="media-tab active" data-media="video">Video</button>
+                            <button class="media-tab" data-media="script">Script</button>
+                        </div>
+                        <div class="media-content">
+                            <div class="video-player active" id="rusty-nickels-video">
+                                <div class="placeholder-video">
+                                    <i class="fas fa-play-circle"></i>
+                                    <p>Video content will be embedded here</p>
+                                </div>
+                            </div>
+                            <div class="script-reader" id="rusty-nickels-script">
+                                <div class="placeholder-script">
+                                    <i class="fas fa-file-pdf"></i>
+                                    <p>Script PDF will be embedded here</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer hidden">
+        <div class="container">
+            <p>&copy; 2026 Pearl Light Productions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="database.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
